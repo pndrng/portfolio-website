@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Panduranga B P — Data Engineer, ML Enthusiast & 3D Printing Entrepreneur based in Mysuru, India. Explore my portfolio, projects, and business ventures.">
+  <meta name="keywords" content="Panduranga B P, Data Engineer, Machine Learning, 3D Printing, Portfolio, Python, SQL, AWS, Mysuru">
+  <meta name="author" content="Panduranga B P">
+  <meta property="og:title" content="Panduranga B P — Data Engineer & 3D Printing Entrepreneur">
+  <meta property="og:description" content="Data Engineer transforming raw data into actionable insights. Explore my portfolio, projects, and 3D printing business venture.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pandurangabp.in">
+  <title>Panduranga B P — Data Engineer & 3D Printing Entrepreneur</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='15' fill='%230a0e1a'/><text x='50' y='68' text-anchor='middle' font-size='55' font-weight='bold' font-family='Arial' fill='%2300d4aa'>P</text></svg>">
+</head>
+<body>
+  <!-- Background Elements -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <canvas id="bg-particles" class="bg-particles" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#hero" class="navbar__logo" id="nav-logo">
+        <div class="navbar__logo-icon">P</div>
+        Panduranga
+      </a>
+      <div class="navbar__links" id="nav-links">
+        <a href="#about" class="navbar__link" id="nav-about">About</a>
+        <a href="#experience" class="navbar__link" id="nav-experience">Experience</a>
+        <a href="#skills" class="navbar__link" id="nav-skills">Skills</a>
+        <a href="#printing" class="navbar__link" id="nav-printing">3D Printing</a>
+        <a href="#projects" class="navbar__link" id="nav-projects">Projects</a>
+        <a href="#education" class="navbar__link" id="nav-education">Education</a>
+        <a href="#contact" class="navbar__cta" id="nav-contact">
+          <i class="fas fa-paper-plane"></i> Contact Me
+        </a>
+      </div>
+      <button class="navbar__hamburger" id="nav-hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="assets/images/hero-bg.png" alt="" loading="eager">
+      <div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(10,14,26,0.4) 0%, rgba(10,14,26,0.9) 100%);"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__text">
+        <p class="hero__greeting">
+          <span style="font-size:1.3rem;">👋</span> Hello, I'm
+        </p>
+        <h1 class="hero__name">
+          Panduranga <span>B P</span>
+        </h1>
+        <p class="hero__title">
+          Data Engineer · ML Enthusiast · <span style="color: var(--color-accent-warm);">3D Printing Entrepreneur</span>
+        </p>
+        <p class="hero__description">
+          Transforming raw data into actionable insights and building scalable data pipelines. 
+          Passionate about bridging the gap between data engineering and real-world innovation 
+          through 3D printing.
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary" id="hero-cta-contact">
+            Let's Connect <span class="btn__icon"><i class="fas fa-arrow-right"></i></span>
+          </a>
+          <a href="#projects" class="btn btn--outline" id="hero-cta-projects">
+            <i class="fas fa-code"></i> View Projects
+          </a>
+          <a href="PandurangaBP.pdf" class="btn btn--outline" id="hero-cta-resume" target="_blank" rel="noopener">
+            <i class="fas fa-file-alt"></i> Resume
+          </a>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__avatar-container">
+          <div class="hero__avatar-ring"></div>
+          <div class="hero__avatar-ring hero__avatar-ring--outer"></div>
+          <div class="hero__avatar">
+            <span class="hero__avatar-initials">PBP</span>
+          </div>
+          <div class="hero__floating-badge">
+            <span class="hero__badge-icon">🐍</span> Python Expert
+          </div>
+          <div class="hero__floating-badge">
+            <span class="hero__badge-icon">☁️</span> AWS Cloud
+          </div>
+          <div class="hero__floating-badge">
+            <span class="hero__badge-icon">🛠️</span> 3D Printing
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <span>scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__label">About Me</p>
+        <h2 class="section__title">Who I Am</h2>
+        <p class="section__subtitle">
+          A data-driven professional bridging engineering excellence with entrepreneurial vision
+        </p>
+      </div>
+      <div class="about__grid">
+        <div class="about__image-wrapper reveal reveal--left">
+          <div class="about__image">
+            <img src="assets/images/data-engineering.png" alt="Data Engineering Visualization">
+            <div class="about__image-overlay"></div>
+          </div>
+          <div class="about__stats stagger-children">
+            <div class="about__stat">
+              <div class="about__stat-value" data-count="10">10+</div>
+              <div class="about__stat-label">Years Experience</div>
+            </div>
+            <div class="about__stat">
+              <div class="about__stat-value" data-count="50">50+</div>
+              <div class="about__stat-label">Projects Done</div>
+            </div>
+            <div class="about__stat">
+              <div class="about__stat-value" data-count="3">3+</div>
+              <div class="about__stat-label">Data Teams Led</div>
+            </div>
+          </div>
+        </div>
+        <div class="about__content reveal reveal--right">
+          <h3>Data Engineer with a Maker's Heart</h3>
+          <p>
+            I'm Panduranga B P, a professional based in <strong>Mysuru, Karnataka</strong>, with a unique blend of 
+            <strong>Mechanical Engineering foundations</strong> and <strong>Data Engineering expertise</strong>. My journey 
+            from thermal power engineering to building scalable ETL pipelines has shaped a distinctive 
+            problem-solving perspective.
+          </p>
+          <p>
+            Currently leading data engineering initiatives at <strong>Sudhanand Business Solutions</strong>, I 
+            specialize in designing data architectures using <strong>Python, SQL, AWS, and Snowflake</strong>. 
+            Beyond the data world, I'm channeling my years-long passion for <strong>3D printing</strong> into 
+            an exciting business venture.
+          </p>
+          <div class="about__highlights stagger-children">
+            <div class="about__highlight">
+              <span class="about__highlight-icon"><i class="fas fa-check-circle"></i></span>
+              ETL Pipeline Architecture
+            </div>
+            <div class="about__highlight">
+              <span class="about__highlight-icon"><i class="fas fa-check-circle"></i></span>
+              Cloud Infrastructure (AWS)
+            </div>
+            <div class="about__highlight">
+              <span class="about__highlight-icon"><i class="fas fa-check-circle"></i></span>
+              Business Intelligence
+            </div>
+            <div class="about__highlight">
+              <span class="about__highlight-icon"><i class="fas fa-check-circle"></i></span>
+              Machine Learning Models
+            </div>
+            <div class="about__highlight">
+              <span class="about__highlight-icon"><i class="fas fa-check-circle"></i></span>
+              3D Printing & Prototyping
+            </div>
+            <div class="about__highlight">
+              <span class="about__highlight-icon"><i class="fas fa-check-circle"></i></span>
+              Team Leadership
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__label">Career Journey</p>
+        <h2 class="section__title">Professional Experience</h2>
+        <p class="section__subtitle">
+          A decade of bridging mechanical engineering with modern data technologies
+        </p>
+      </div>
+      <div class="experience__timeline">
+        <!-- Experience 1 -->
+        <div class="experience__item" id="exp-item-1">
+          <div class="experience__dot"></div>
+          <div class="experience__card">
+            <span class="experience__period">
+              <i class="fas fa-calendar-alt"></i> Dec 2023 — Present
+            </span>
+            <h3 class="experience__role">Data Engineer — Team Lead</h3>
+            <p class="experience__company">
+              <i class="fas fa-building"></i> Sudhanand Business Solutions Pvt. Ltd.
+            </p>
+            <p class="experience__description">
+              Leading a team of data professionals in designing and maintaining scalable data 
+              infrastructure. Architect and manage ETL pipelines using Apache Airflow and Matillion, 
+              build business intelligence dashboards with Power BI and Sisense, and drive cloud 
+              migration initiatives on AWS for insurance and healthcare analytics.
+            </p>
+            <div class="experience__tags">
+              <span class="experience__tag">Python</span>
+              <span class="experience__tag">SQL</span>
+              <span class="experience__tag">Apache Airflow</span>
+              <span class="experience__tag">AWS</span>
+              <span class="experience__tag">Snowflake</span>
+              <span class="experience__tag">Power BI</span>
+              <span class="experience__tag">Matillion</span>
+              <span class="experience__tag">Sisense</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Experience 2 -->
+        <div class="experience__item" id="exp-item-2">
+          <div class="experience__dot"></div>
+          <div class="experience__card">
+            <span class="experience__period">
+              <i class="fas fa-calendar-alt"></i> 2013 — 2023
+            </span>
+            <h3 class="experience__role">Assistant Professor — Mechanical Engineering</h3>
+            <p class="experience__company">
+              <i class="fas fa-university"></i> Maharaja Institute of Technology, Mysore
+            </p>
+            <p class="experience__description">
+              Spent a decade in academia nurturing the next generation of engineers. Developed and 
+              delivered courses in thermal engineering and manufacturing technology. Leveraged this 
+              deep domain expertise to pivot into data science, blending technical rigor with 
+              analytical thinking.
+            </p>
+            <div class="experience__tags">
+              <span class="experience__tag">Teaching</span>
+              <span class="experience__tag">Thermal Engineering</span>
+              <span class="experience__tag">Research</span>
+              <span class="experience__tag">Mentorship</span>
+              <span class="experience__tag">Curriculum Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills" style="background: var(--color-bg-secondary);">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__label">Tech Stack</p>
+        <h2 class="section__title">Skills & Expertise</h2>
+        <p class="section__subtitle">
+          A comprehensive toolkit spanning data engineering, cloud platforms, and creative fabrication
+        </p>
+      </div>
+      <div class="skills__categories stagger-children">
+        <!-- Languages & Databases -->
+        <div class="skills__category" id="skill-languages">
+          <div class="skills__category-icon">💻</div>
+          <h3 class="skills__category-title">Languages & Databases</h3>
+          <div class="skills__list">
+            <span class="skills__item"><span class="skills__item-dot"></span> Python</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> SQL</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> Snowflake</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> Amazon Redshift</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> PostgreSQL</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> MySQL</span>
+          </div>
+        </div>
+        
+        <!-- Tools & Frameworks -->
+        <div class="skills__category" id="skill-tools">
+          <div class="skills__category-icon">🔧</div>
+          <h3 class="skills__category-title">Tools & Frameworks</h3>
+          <div class="skills__list">
+            <span class="skills__item"><span class="skills__item-dot"></span> Apache Airflow</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> Matillion</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> Power BI</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> Sisense</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> Git / GitHub</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> Docker</span>
+          </div>
+        </div>
+        
+        <!-- Cloud & Infrastructure -->
+        <div class="skills__category" id="skill-cloud">
+          <div class="skills__category-icon">☁️</div>
+          <h3 class="skills__category-title">Cloud & Infrastructure</h3>
+          <div class="skills__list">
+            <span class="skills__item"><span class="skills__item-dot"></span> AWS EC2</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> AWS S3</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> AWS Lambda</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> Google Cloud</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> ETL Pipelines</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> Data Warehousing</span>
+          </div>
+        </div>
+        
+        <!-- Domain Expertise -->
+        <div class="skills__category" id="skill-domain">
+          <div class="skills__category-icon">🎯</div>
+          <h3 class="skills__category-title">Domain Expertise</h3>
+          <div class="skills__list">
+            <span class="skills__item"><span class="skills__item-dot"></span> Data Mining</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> Predictive Analytics</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> Machine Learning</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> Healthcare Analytics</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> Insurance Data</span>
+            <span class="skills__item"><span class="skills__item-dot"></span> 3D Printing / CAD</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3D Printing Section -->
+  <section class="section printing" id="printing">
+    <div class="container">
+      <div class="printing__grid">
+        <div class="printing__content reveal reveal--left">
+          <div class="printing__badge">
+            <i class="fas fa-rocket"></i> Upcoming Venture
+          </div>
+          <h2 class="printing__title">
+            Turning a Passion for<br>
+            <span>3D Printing</span> Into Business
+          </h2>
+          <p class="printing__description">
+            What started as a fascinating hobby has evolved into an entrepreneurial vision. I'm 
+            building a 3D printing business in Mysuru that will offer custom prototyping, 
+            product design, and on-demand manufacturing services — merging digital precision 
+            with physical creation.
+          </p>
+          <div class="printing__features">
+            <div class="printing__feature">
+              <span class="printing__feature-icon">🏗️</span>
+              <div>
+                <div class="printing__feature-title">Custom Prototyping</div>
+                <p class="printing__feature-text">Rapid prototyping for startups and product teams</p>
+              </div>
+            </div>
+            <div class="printing__feature">
+              <span class="printing__feature-icon">🎨</span>
+              <div>
+                <div class="printing__feature-title">Product Design</div>
+                <p class="printing__feature-text">End-to-end design and fabrication solutions</p>
+              </div>
+            </div>
+            <div class="printing__feature">
+              <span class="printing__feature-icon">⚙️</span>
+              <div>
+                <div class="printing__feature-title">On-Demand Manufacturing</div>
+                <p class="printing__feature-text">Small-batch production runs with precision</p>
+              </div>
+            </div>
+            <div class="printing__feature">
+              <span class="printing__feature-icon">📐</span>
+              <div>
+                <div class="printing__feature-title">CAD Consultation</div>
+                <p class="printing__feature-text">Professional 3D modeling and design services</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn--primary" id="printing-cta">
+            Discuss Your Project <span class="btn__icon"><i class="fas fa-arrow-right"></i></span>
+          </a>
+        </div>
+        <div class="printing__visual reveal reveal--right">
+          <img src="assets/images/3d-printing.png" alt="3D Printing in action" class="printing__image" loading="lazy">
+          <div class="printing__image-overlay"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__label">My Work</p>
+        <h2 class="section__title">Featured Projects</h2>
+        <p class="section__subtitle">
+          A selection of data engineering and analysis projects showcasing technical depth
+        </p>
+      </div>
+      <div class="projects__grid stagger-children">
+        <!-- Project 1 -->
+        <div class="project-card" id="project-1">
+          <div class="project-card__image">
+            <img src="assets/images/data-engineering.png" alt="GitHub Scala Analysis" loading="lazy">
+            <div class="project-card__image-overlay"></div>
+          </div>
+          <div class="project-card__content">
+            <p class="project-card__category">Data Analysis</p>
+            <h3 class="project-card__title">GitHub History of the Scala Language</h3>
+            <p class="project-card__description">
+              Deep-dive analysis of the Scala programming language's evolution on GitHub. 
+              Explored contributor patterns, commit trends, and community growth over time 
+              using Python data science libraries.
+            </p>
+            <div class="project-card__tags">
+              <span class="project-card__tag">Python</span>
+              <span class="project-card__tag">Pandas</span>
+              <span class="project-card__tag">Data Analysis</span>
+              <span class="project-card__tag">GitHub API</span>
+            </div>
+            <a href="https://github.com/pandurangabp" class="project-card__link" target="_blank" rel="noopener">
+              View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Project 2 -->
+        <div class="project-card" id="project-2">
+          <div class="project-card__image">
+            <img src="assets/images/hero-bg.png" alt="Digital Marketing Analytics" loading="lazy">
+            <div class="project-card__image-overlay"></div>
+          </div>
+          <div class="project-card__content">
+            <p class="project-card__category">Marketing Analytics</p>
+            <h3 class="project-card__title">Impact of Online Marketing on Digital Music Sales</h3>
+            <p class="project-card__description">
+              Quantified the effectiveness of online marketing strategies on digital music 
+              sales using statistical modeling and regression analysis. Identified key 
+              marketing channels driving revenue.
+            </p>
+            <div class="project-card__tags">
+              <span class="project-card__tag">Python</span>
+              <span class="project-card__tag">Statistics</span>
+              <span class="project-card__tag">Regression</span>
+              <span class="project-card__tag">Visualization</span>
+            </div>
+            <a href="https://github.com/pandurangabp" class="project-card__link" target="_blank" rel="noopener">
+              View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Project 3 -->
+        <div class="project-card" id="project-3">
+          <div class="project-card__image">
+            <img src="assets/images/data-engineering.png" alt="ETL Pipeline" loading="lazy">
+            <div class="project-card__image-overlay"></div>
+          </div>
+          <div class="project-card__content">
+            <p class="project-card__category">Data Engineering</p>
+            <h3 class="project-card__title">Data Engineering Mastery Dashboard</h3>
+            <p class="project-card__description">
+              Interactive learning dashboard covering comprehensive data engineering modules 
+              including Python, SQL, cloud services, ETL orchestration, and modern data 
+              stack components.
+            </p>
+            <div class="project-card__tags">
+              <span class="project-card__tag">HTML/CSS/JS</span>
+              <span class="project-card__tag">Dashboard</span>
+              <span class="project-card__tag">Education</span>
+              <span class="project-card__tag">Interactive</span>
+            </div>
+            <a href="https://github.com/pandurangabp" class="project-card__link" target="_blank" rel="noopener">
+              View on GitHub <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__label">Academic Background</p>
+        <h2 class="section__title">Education</h2>
+        <p class="section__subtitle">
+          A strong engineering foundation that fuels my data-driven approach
+        </p>
+      </div>
+      <div class="education__grid stagger-children">
+        <div class="education__card" id="edu-mtech">
+          <div class="education__icon">🎓</div>
+          <h3 class="education__degree">Master of Technology (M.Tech)</h3>
+          <p class="education__school">Siddaganga Institute of Technology, Tumkur</p>
+          <p class="education__year"><i class="fas fa-calendar"></i> Graduated 2013</p>
+          <p class="education__detail">
+            Specialization in Thermal Power Engineering. Developed strong analytical skills 
+            and research methodology that later became the bedrock of my data engineering career.
+          </p>
+        </div>
+        
+        <div class="education__card" id="edu-btech">
+          <div class="education__icon">📚</div>
+          <h3 class="education__degree">Bachelor of Engineering (B.E.)</h3>
+          <p class="education__school">P.E.S. College of Engineering, Mandya</p>
+          <p class="education__year"><i class="fas fa-calendar"></i> Graduated 2011</p>
+          <p class="education__detail">
+            Mechanical Engineering degree providing a solid foundation in engineering 
+            principles, computational methods, and systematic problem-solving approaches.
+          </p>
+        </div>
+        
+        <div class="education__card" id="edu-pu">
+          <div class="education__icon">🏫</div>
+          <h3 class="education__degree">Pre-University (PCME)</h3>
+          <p class="education__school">Sri Lakshmi Hayagreeva PU College</p>
+          <p class="education__year"><i class="fas fa-calendar"></i> Completed 2007</p>
+          <p class="education__detail">
+            Physics, Chemistry, Mathematics, and Electronics — building the foundational 
+            scientific thinking that guides my technical work today.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__label">Get in Touch</p>
+        <h2 class="section__title">Let's Work Together</h2>
+        <p class="section__subtitle">
+          Whether it's data engineering, 3D printing, or a new collaboration — I'd love to hear from you
+        </p>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info reveal reveal--left">
+          <h3>Ready to Connect?</h3>
+          <p>
+            I'm always open to discussing data engineering opportunities, 3D printing 
+            projects, or interesting collaborations. Let's build something remarkable together.
+          </p>
+          <div class="contact__methods">
+            <div class="contact__method" id="contact-email">
+              <div class="contact__method-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>
+                <div class="contact__method-label">Email</div>
+                <div class="contact__method-value">panduranga.bp@gmail.com</div>
+              </div>
+            </div>
+            <div class="contact__method" id="contact-location">
+              <div class="contact__method-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <div class="contact__method-label">Location</div>
+                <div class="contact__method-value">Mysuru, Karnataka, India</div>
+              </div>
+            </div>
+            <div class="contact__method" id="contact-website">
+              <div class="contact__method-icon">
+                <i class="fas fa-globe"></i>
+              </div>
+              <div>
+                <div class="contact__method-label">Website</div>
+                <div class="contact__method-value">pandurangabp.in</div>
+              </div>
+            </div>
+          </div>
+          <div class="contact__social">
+            <a href="https://www.linkedin.com/in/pandurangabp/" class="contact__social-link" id="social-linkedin" target="_blank" rel="noopener" aria-label="LinkedIn Profile">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/pandurangabp" class="contact__social-link" id="social-github" target="_blank" rel="noopener" aria-label="GitHub Profile">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://pandurangabp.in" class="contact__social-link" id="social-website" target="_blank" rel="noopener" aria-label="Personal Website">
+              <i class="fas fa-globe"></i>
+            </a>
+          </div>
+        </div>
+        <div class="contact__form-card reveal reveal--right">
+          <form class="contact__form" id="contact-form" action="https://formspree.io/f/yourformid" method="POST">
+            <div class="form__row">
+              <div class="form__group">
+                <label for="form-name" class="form__label">Full Name</label>
+                <input type="text" id="form-name" name="name" class="form__input" placeholder="John Doe" required>
+              </div>
+              <div class="form__group">
+                <label for="form-email" class="form__label">Email Address</label>
+                <input type="email" id="form-email" name="email" class="form__input" placeholder="john@example.com" required>
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="form-subject" class="form__label">Subject</label>
+              <input type="text" id="form-subject" name="subject" class="form__input" placeholder="Data Engineering Inquiry / 3D Printing Project">
+            </div>
+            <div class="form__group">
+              <label for="form-message" class="form__label">Message</label>
+              <textarea id="form-message" name="message" class="form__textarea" placeholder="Tell me about your project or idea..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary" id="form-submit" style="width: 100%; justify-content: center;">
+              Send Message <span class="btn__icon"><i class="fas fa-paper-plane"></i></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <p class="footer__text">
+          © 2026 <span>Panduranga B P</span>. Crafted with passion, powered by data.
+        </p>
+        <div class="footer__links">
+          <a href="https://www.linkedin.com/in/pandurangabp/" class="footer__link" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/pandurangabp" class="footer__link" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://pandurangabp.in" class="footer__link" target="_blank" rel="noopener">Blog</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
